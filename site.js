@@ -1,0 +1,1 @@
+(function(){var q=document.getElementById('q');if(!q)return;q.addEventListener('input',function(){var v=q.value.toLowerCase().trim();document.querySelectorAll('[data-s]').forEach(function(el){el.hidden=v&&el.textContent.toLowerCase().indexOf(v)===-1;});});})();

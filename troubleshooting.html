@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Troubleshooting · Resolve Helper</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<aside class="side"><a class="brand" href="index.html">Resolve Helper</a><nav aria-label="Sections"><a href="index.html">Home</a><a href="hotkeys.html">Hotkeys</a><a href="titles.html">Titles and text effects</a><a href="transitions.html">Transitions</a><a href="luts.html">LUTs</a><a href="captions.html">Auto captions</a><a href="presets.html">Export presets</a><a href="troubleshooting.html" class="on" aria-current="page">Troubleshooting</a></nav></aside>
+<main class="main"><div class="col">
+<span class="chip">DaVinci Resolve Free · macOS</span>
+
+<div><h1>Troubleshooting</h1><p class="lead">Common problems and quick fixes.</p></div>
+<label class="search"><span class="crumb">Search</span><input id="q" type="search" placeholder="Search problems" autocomplete="off"></label>
+<section class="panel" data-s><h2>Clips show as offline (red)</h2><p>The file moved or the drive is unplugged. Plug the drive back in, or right-click the clip in the Media Pool and choose <b>Relink Selected Clips</b>, then point to the folder.</p></section>
+<section class="panel" data-s><h2>Playback is choppy</h2><p>Try lowering playback quality: use the <b>Playback</b> menu and pick a smaller <b>Timeline Proxy Resolution</b>. You can also close other apps and make sure your computer is not low on storage.</p></section>
+<section class="panel" data-s><h2>No sound</h2><p>Check that the track is not muted, your Mac volume is up, and the right output is chosen in Resolve's preferences. Also check the clip itself has audio.</p></section>
+<section class="panel" data-s><h2>Export is stuck or fails</h2><p>Make sure the save location has free space and the clips are not offline. Try a different preset or restart Resolve and render again.</p></section>
+<section class="panel" data-s><h2>A title or effect is missing</h2><p>Quit Resolve fully and reopen it after installing a pack. Then check the Effects panel again.</p></section>
+<section class="panel" data-s><h2>Something says Studio only</h2><p>Some effects only work in the paid Studio version. Pick a different one that works in the free version.</p></section>
+<section class="panel" data-s><h2>My project will not open</h2><p>Open the <b>Project Manager</b> and look for an earlier version or backup. Saving often with Cmd+S helps.</p></section>
+
+</div></main>
+</div>
+<script src="site.js"></script>
+</body>
+</html>
